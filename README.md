@@ -1,5 +1,9 @@
 # World News in One Image — 29 November 2026
 
+[![make.fun](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129)
+[![Rank](https://make.fun/badge/news-image-20261129/gealachzh-glitch/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129)
+[![Reward](https://make.fun/badge/news-image-20261129/gealachzh-glitch/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129)
+
 Entry for the make.fun bounty
 **“Sum up 29 November's world news in one image”**
 (https://make.fun/bounty/news-image-20261129)
